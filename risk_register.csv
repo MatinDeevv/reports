@@ -1,0 +1,13 @@
+risk_id,category,severity,description,evidence,probability,impact,immediate_containment,long_term_control,owner_role,gate
+RISK-001,Research,P0,Forward selection contamination,"FROM tools/forward_holdout_search.py:140-161",High,Critical,Block all return claims,Pre-registered untouched holdout,Research integrity lead,Independent rerun
+RISK-002,ML,P0,Same-day feature leakage,"dominion/aphelion/gold_feature_pack.py:11-21",High,Critical,Quarantine feature/model results,Causal feature library and timestamp tests,ML lead,Leakage proof
+RISK-003,Security,P0,Arbitrary generated/strategy code execution,"hephaestus/validator.py:317-326; nacktester strategy_runtime.py:161",High,Critical,Deny execution,OS sandbox/allowlist/no secrets,Security lead,Sandbox penetration test
+RISK-004,Execution,P0,Unsafe direct broker adapter,"traderbolt/broker_adapters.py:147-218",Medium,Critical,Quarantine adapter,New durable OMS,Execution lead,Paper fault matrix
+RISK-005,Data,P1,Claim inputs absent/unversioned,"FROM external absolute paths; VORTEX processed missing",High,High,Block reproduction claims,Immutable raw/catalog manifests,Data lead,Independent rebuild
+RISK-006,Simulation,P1,Invalid fill/accounting assumptions,"Aphelion/nacktester/FROM simulators",High,High,Do not use PnL,Canonical golden-ledger simulator,Simulation lead,Golden fixtures
+RISK-007,Risk,P1,No reconciled risk/flatten,"VORTEX close no-op; local state",High,Critical,No paper/live,Independent risk gateway/broker reconciliation,Risk lead,Flatten drill
+RISK-008,Reliability,P1,CI/package/reproducibility gaps,"DataPipeline pyproject; root CI census",High,High,No promotion,Hash locks/root CI/SBOM,Platform lead,Full CI
+RISK-009,Architecture,P1,Divergent copied modules,"Dominion/GIGA/merger copy comparisons",High,High,No direct imports,Single owner/contracts/SHA map,Architecture lead,Dependency graph
+RISK-010,Evidence,P1,Damaged legacy checkout,"Aphelion-Research--WSL 3297 staged deletions",Medium,Medium,Preserve Git object evidence,Separate restore/checksum,Archive steward,Recovered tree hash
+RISK-011,Research,P1,VORTEX label-horizon overlap,"VORTEX labels/labeling.py:44-61; validation/walk_forward.py:280-294",High,High,Block strategy approval,Purge/embargo validation with locked rerun,Research integrity lead,Temporal-overlap test
+RISK-012,Reliability,P1,DataPipeline package and boundary defect,"DataPipeline pyproject.toml:40; tests/test_boundary_imports.py",High,High,Block extraction release,Correct package root and enforce boundaries,Platform lead,Disposable install plus boundary CI

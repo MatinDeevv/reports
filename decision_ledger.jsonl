@@ -1,0 +1,8 @@
+{"id":"D001","decision":"clean integration spine","status":"approved recommendation","basis":"legacy copies diverge and contain critical safety/research defects"}
+{"id":"D002","decision":"no capital deployment","status":"blocked","basis":"no positive alpha claim survives evidence gates; OMS/risk incomplete"}
+{"id":"D003","decision":"DataPipeline data donor","status":"conditional","basis":"strong contracts/lineage; repair packaging/concurrency and reproduce artifact"}
+{"id":"D004","decision":"Future-engine feature donor","status":"conditional","basis":"focused boundary; enforce schema/model hash and causal replay"}
+{"id":"D005","decision":"VORTEX simulator/risk donor","status":"conditional","basis":"good modeling patterns; fix label purge and no-op flatten"}
+{"id":"D006","decision":"FROM terminal donor","status":"conditional","basis":"separate daemon/client and read-only telemetry; exclude placeholder live path"}
+{"id":"D007","decision":"Dominion/GIGA/merger","status":"preserve not adopt","basis":"duplicate divergence, leakage, exec/deserialization risks"}
+{"id":"D008","decision":"traderbolt/nacktester/AGI runners","status":"quarantine","basis":"unsafe execution or broker write surfaces"}

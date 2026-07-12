@@ -1,0 +1,12 @@
+{
+  "foundation": "clean_integration_spine",
+  "capital_status": "blocked",
+  "components": [
+    {"name":"data_contracts","source_repo":"MatinDeevv--DataPipeline","paths":["mt5pipe/contracts","mt5pipe/catalog","mt5pipe/compiler","mt5pipe/truth"],"target":"packages/data","gate":"immutable manifest rebuild"},
+    {"name":"market_capture","source_repo":"MatinDeevv--DataPipeline","paths":["mt5pipe/ingestion","mt5pipe/merge","mt5pipe/quality","mt5pipe/bars"],"target":"packages/data","gate":"resume and quality fixtures"},
+    {"name":"features","source_repo":"Aphelion-Research--Future-engine","paths":["src/aphelion/feature_engine","src/aphelion/inference/feature_schema.py"],"target":"packages/research","gate":"schema hash causal replay"},
+    {"name":"simulation","source_repo":"hybrid","paths":["Aphelion-Research--VORTEX/src/vortex/backtest","MatinDeevv--cpp-cooker/aphelion/src/account.cpp","MatinDeevv--cpp-cooker/aphelion/src/execution.cpp","MatinDeevv--cpp-cooker/aphelion/src/replay_engine.cpp"],"target":"packages/simulation","gate":"golden event ledgers"},
+    {"name":"terminal","source_repo":"Aphelion-Research--from","paths":["from/terminal/daemon","from/terminal/client","from/tools/mt5_bridge.py"],"target":"apps/terminal","gate":"read-only protocol recovery"},
+    {"name":"code_intelligence","source_repo":"MatinDeevv--wsl","paths":["dominion_loader","dominion_ai"],"target":"tools/code-intel","gate":"authenticated local bridge"}
+  ]
+}

@@ -1,0 +1,10 @@
+{"id":"F001","severity":"P0","status":"contradicted","repo":"Aphelion-Research--from","path":"from/tools/forward_holdout_search.py:140-161","finding":"Forward PnL ranks candidates; true-forward claim contaminated."}
+{"id":"F002","severity":"P0","status":"observed","repo":"MatinDeevv--dominion","path":"dominion/aphelion/gold_feature_pack.py:11-21","finding":"Same-day final Asian range leaks into earlier rows."}
+{"id":"F003","severity":"P0","status":"observed","repo":"Aphelion-Research--dominion","path":"aphelion/hephaestus/validator.py:317-326","finding":"Generated Python executes in parent interpreter."}
+{"id":"F004","severity":"P0","status":"observed","repo":"MatinDeevv--traderbolt","path":"broker_adapters.py:147-218","finding":"Unsafe direct broker write adapter."}
+{"id":"F005","severity":"P1","status":"observed","repo":"Aphelion-Research--VORTEX","path":"src/vortex/labels/labeling.py:44-61","finding":"Future labels lack walk-forward horizon purge."}
+{"id":"F006","severity":"P1","status":"observed","repo":"MatinDeevv--DataPipeline","path":"pyproject.toml:40","finding":"Wheel package root points to nonexistent data/mt5pipe."}
+{"id":"F007","severity":"P1","status":"observed","repo":"Aphelion-Research--VORTEX","path":"src/vortex/mt5/execution.py:148-163","finding":"Emergency flatten does not close positions."}
+{"id":"F008","severity":"P1","status":"observed","repo":"MatinDeevv--nacktester","path":"aphelion_lab/backtest_engine.py:341-344","finding":"Inclusive-bar strategy context and close fills compromise results."}
+{"id":"F009","severity":"P1","status":"observed","repo":"Aphelion-Research--WSL","path":"worktree","finding":"3297 staged deletions; restore separately before source use."}
+{"id":"F010","severity":"P1","status":"observed","repo":"platform-wide","path":"root CI census","finding":"Only five of 28 roots expose CI; reproducibility gates incomplete."}
