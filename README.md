@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![Size](https://img.shields.io/badge/Size-178KB-4A90E2?style=for-the-badge) ![MatinDeevv](https://img.shields.io/badge/Owner-MatinDeevv-6366f1?style=for-the-badge)
+  <img src="https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge" alt="Visibility"> <img src="https://img.shields.io/badge/178%20KB-4A90E2?style=for-the-badge" alt="Size"> <img src="https://img.shields.io/badge/MatinDeevv-6366f1?style=for-the-badge" alt="Owner">
 </p>
 
 <p align="center">
@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-![audit](https://img.shields.io/badge/audit-2E86AB?style=flat-square) ![evidence](https://img.shields.io/badge/evidence-2E86AB?style=flat-square) ![powershell](https://img.shields.io/badge/powershell-2E86AB?style=flat-square) ![archival](https://img.shields.io/badge/archival-2E86AB?style=flat-square)
+<img src="https://img.shields.io/badge/audit-2E86AB?style=flat-square" alt="audit"> <img src="https://img.shields.io/badge/evidence-2E86AB?style=flat-square" alt="evidence"> <img src="https://img.shields.io/badge/powershell-2E86AB?style=flat-square" alt="powershell"> <img src="https://img.shields.io/badge/archival-2E86AB?style=flat-square" alt="archival">
 </p>
 
 <p align="center">
-![PowerShell](https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge)
-![PowerShell](https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge" alt="PowerShell">
+<img src="https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge" alt="PowerShell">
 </p>
 
 ---
@@ -40,7 +40,7 @@
 
 ## 📖 Overview
 
-A completed audit evidence repository — archival/template value, not software.
+A completed audit evidence repository — archival/template value.
 
 > This repository is part of the **MatinDeevv GitHub Portfolio** and has been professionally audited and scored as part of a comprehensive 52-repository portfolio review.
 
@@ -48,19 +48,24 @@ A completed audit evidence repository — archival/template value, not software.
 
 ## ✨ Features
 
-### ✅ Audit evidence
-Completed repository audit
 
-### ✅ Archival value
-Template for future audits
+<div class="feature-card">
+  <strong>✅ Audit evidence</strong><br>
+  Completed repository audit
+</div>
+
+<div class="feature-card">
+  <strong>✅ Archival value</strong><br>
+  Template for future audits
+</div>
 
 ---
 
 ## 🛠️ Tech Stack
 
-![PowerShell](https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge" alt="PowerShell">
 
-![PowerShell](https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge" alt="PowerShell">
 
 ---
 
@@ -161,5 +166,5 @@ All Rights Reserved. Internal use only.
 
 <p align="center">
   <b>Built with ⚡ for the MatinDeevv portfolio</b><br>
-  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a> • <a href="https://github.com/MatinDeevv?tab=repositories&q=&type=private&sort=updated">📊 Portfolio Overview</a>
+  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a>
 </p>
