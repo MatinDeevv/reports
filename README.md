@@ -1,17 +1,27 @@
 <p align="center">
-  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![Size](https://img.shields.io/badge/Size-178KB-4A90E2?style=for-the-badge) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-</p>
-
-<h1 align="center">
-  Reports — Audit Evidence
-</h1>
-
-<p align="center">
-  Completed audit evidence repository — archival/template value, not software.
+  <a href="https://github.com/MatinDeevv/reports">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Reports — Audit Evidence&fontSize=50&fontColor=fff&animation=twinkling" width="100%"/>
+  </a>
 </p>
 
 <p align="center">
-![audit](https://img.shields.io/badge/audit-2E86AB?style=flat-square) ![evidence](https://img.shields.io/badge/evidence-2E86AB?style=flat-square) ![powershell](https://img.shields.io/badge/powershell-2E86AB?style=flat-square) ![template](https://img.shields.io/badge/template-2E86AB?style=flat-square) ![archival](https://img.shields.io/badge/archival-2E86AB?style=flat-square)
+  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![178 KB](https://img.shields.io/badge/178-KB-4A90E2?style=for-the-badge)
+</p>
+
+<p align="center">
+  <i>Completed audit evidence repository</i>
+</p>
+
+<p align="center">
+![audit](https://img.shields.io/badge/audit-2E86AB?style=flat-square) ![evidence](https://img.shields.io/badge/evidence-2E86AB?style=flat-square) ![powershell](https://img.shields.io/badge/powershell-2E86AB?style=flat-square) ![template](https://img.shields.io/badge/template-2E86AB?style=flat-square) ![archival](https://img.shields.io/badge/archival-2E86AB?style=flat-square) ![maintain](https://img.shields.io/badge/maintain-2E86AB?style=flat-square)
+</p>
+
+<p align="center">
+![PowerShell](https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge)
+</p>
+
+<p align="center">
+![PowerShell](https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge)
 </p>
 
 ---
@@ -24,13 +34,13 @@ A completed audit evidence repository. Archival and template value rather than a
 
 ## 🚀 Quick Start
 
-### Installation
+### 🛠️ Installation
 
 ```bash
 N/A
 ```
 
-### Run
+### ▶️ Run
 
 ```bash
 N/A
@@ -38,16 +48,20 @@ N/A
 
 ---
 
-## 🛠️ Architecture
+## ✨ Features
 
-```
-reports/
-├── README.md          # This file
-├── src/               # Core source code
-├── tests/             # Test suite
-├── docs/              # Documentation
-└── config/            # Configuration files
-```
+- ✅ Completed audit evidence
+- ✅ Archival / template value
+- ✅ PowerShell-based
+- ✅ Not active software
+
+---
+
+## 🛠️ Tech Stack
+
+![PowerShell](https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge)
+
+![PowerShell](https://img.shields.io/badge/PowerShell-2E86AB?style=for-the-badge)
 
 ---
 
@@ -55,10 +69,11 @@ reports/
 
 | Metric | Status |
 |--------|--------|
-| Visibility | Public |
-| Size | 178 KB |
-| Last Activity | 2026-07-12T04:18:51Z |
-| Languages | PowerShell |
+| **Visibility** | Public |
+| **Size** | 178 KB |
+| **Languages** | PowerShell |
+| **Last Activity** | 2026-07-12T04:18:51Z |
+| **Owner** | MatinDeevv |
 
 ---
 
@@ -79,5 +94,9 @@ All Rights Reserved. Internal use only.
 ---
 
 <p align="center">
-  Built with ⚡ for the MatinDeevv portfolio
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&height=100&section=footer" width="100%"/>
+</p>
+
+<p align="center">
+  <b>Built with ⚡ for the MatinDeevv portfolio</b>
 </p>
